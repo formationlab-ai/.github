@@ -1,5 +1,3 @@
-Formation Lab is an independent inquiry into human development in the age of artificial intelligence.
-
 How do we learn to think, create and judge for ourselves? What happens when AI can do the very work through which we develop those abilities?
 
 How might we design tools, practices and institutions that expand what we can become, individually and together?
@@ -17,5 +15,8 @@ In April they walk the route together. The neighbor shows the volunteer the high
 They come back with a different question. Which route can people use all year?
 
 AI can help a beginner draw a map. Can it also help a mapmaker learn when to doubt one? And who gets to change the form?
+
+**[What improves when AI helps?](https://github.com/formationlab-ai/research)**  
+Three experiments in writing, mathematics and physics, accompanied by an eight-study reading guide.
 
 *Editorial direction by Brandon Lovejoy.*
