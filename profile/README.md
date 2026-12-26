@@ -1,22 +1,34 @@
+<img src="art/two-cardinals.png" width="100%" alt="A cardinal perches on a branch. Beside an older adult, a child looks up past a laptop showing a pixelated cardinal.">
+
+## [Research collection](https://github.com/formationlab-ai/research/blob/main/collection/README.md)
+
+48 works across 10 subjects  
+[8 annotated by Formation Lab](https://github.com/formationlab-ai/research/blob/main/STUDIES.md)
+
+**[Lab writing](https://github.com/formationlab-ai/research/blob/main/collection/writing.md)** · Our research note, comparisons and illustrated exercises  
+**Find** · [Bibliography](https://github.com/formationlab-ai/research/blob/main/collection/find/bibliography.md) · [Authors A–Z](https://github.com/formationlab-ai/research/blob/main/collection/find/authors.md)
+
+**Minds and machines**  
+[Judgment and human agency](https://github.com/formationlab-ai/research/blob/main/collection/subjects/judgment.md)  
+[Advice and relationships](https://github.com/formationlab-ai/research/blob/main/collection/subjects/advice.md)  
+[Consciousness and sentience](https://github.com/formationlab-ai/research/blob/main/collection/subjects/consciousness.md)  
+[Machine capabilities](https://github.com/formationlab-ai/research/blob/main/collection/subjects/capabilities.md)
+
+**Society and technology**  
+[Institutions and power](https://github.com/formationlab-ai/research/blob/main/collection/subjects/institutions.md)  
+[Diversity and representation](https://github.com/formationlab-ai/research/blob/main/collection/subjects/diversity.md)  
+[History of technology](https://github.com/formationlab-ai/research/blob/main/collection/subjects/history.md)
+
+**Learning and making**  
+[Learning and retention](https://github.com/formationlab-ai/research/blob/main/collection/subjects/learning.md)  
+[Authorship and suggestions](https://github.com/formationlab-ai/research/blob/main/collection/subjects/authorship.md)  
+[Work and expertise](https://github.com/formationlab-ai/research/blob/main/collection/subjects/work.md)
+
+---
+
 How do we learn to think, create and judge for ourselves? What happens when AI can do the very work through which we develop those abilities?
 
 How might we design tools, practices and institutions that expand what we can become, individually and together?
 
-## Who gets to change the map?
-
-Imagine a town choosing a walking route between two parks. A volunteer traces the shortest path on an aerial photograph taken in August. A neighbor points to a bend in the path.
-
-**“That’s where the stream runs in April.”**
-
-The town’s form has a box for distance. Where can the neighbor put April?
-
-In April they walk the route together. The neighbor shows the volunteer the high-water marks on the trees. At the next bend, the volunteer points one out.
-
-They come back with a different question. Which route can people use all year?
-
-AI can help a beginner draw a map. Can it also help a mapmaker learn when to doubt one? And who gets to change the form?
-
-**[What improves when AI helps?](https://github.com/formationlab-ai/research)**  
-Three experiments in writing, mathematics and physics, accompanied by an eight-study reading guide.
-
-*Editorial direction by Brandon Lovejoy.*
+Brandon Lovejoy, Editor · [Citations and corrections](https://github.com/formationlab-ai/research/blob/main/collection/editions.md)  
+AI-generated illustration for Formation Lab. No publication or reuse rights granted.
