@@ -5,7 +5,7 @@
 48 works across 10 subjects  
 [8 annotated by Formation Lab](https://github.com/formationlab-ai/research/blob/main/STUDIES.md)
 
-**[Lab writing](https://github.com/formationlab-ai/research/blob/main/collection/writing.md)** · Our research note, comparisons and illustrated exercises  
+**[Lab writing](https://github.com/formationlab-ai/research/blob/main/collection/writing.md)** · Our research note, comparisons and an illustrated walk  
 **Find** · [Bibliography](https://github.com/formationlab-ai/research/blob/main/collection/find/bibliography.md) · [Authors A–Z](https://github.com/formationlab-ai/research/blob/main/collection/find/authors.md)
 
 **Minds and machines**  
